@@ -9,3 +9,5 @@ and Contact Forms using wp=mail with the [[https://zuluedm.com/trusted-sender/1.
 1.0 The final version will have [[https://support.zululabs.com/api/warrior/1.0][API integration ]] to ensure settings are seamless.
 
 Thanks to PHP Mailer
+
+[[https://zuluedm.com/pricing?utm_source=Zulu%20eDM&utm_medium=Gitub%20Page&utm_campaign=SMTP-WP_plugin][https://zuluedm.com/trusted-sender/1.0/dist/img/ZulueDMLarge360.png]]
