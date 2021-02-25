@@ -1,13 +1,1 @@
-Welcome to the zulu-edm-smtp-email-relay wiki!
-
-0.0.1
-Initial Version is to allow Zulu eDM SMTP users to integrate their WordPress email
-and Contact Forms using wp=mail with the [[https://zuluedm.com/trusted-sender/1.0/zuluedmsettings.php?utm_source=Zulu%20eDM&utm_medium=Landing%20Page&utm_campaign=Trusted%20Sender][Zulu Trusted Sender Email Reputation builder]].
-
-0.0.2 will deploy the reputation tools and [[https://zuluedm.com/trusted-sender/1.0/email-tools.php][DMARC / Trusted Check]]
-
-1.0 The final version will have [[https://support.zululabs.com/api/warrior/1.0][API integration ]] to ensure settings are seamless.
-
-Thanks to PHP Mailer
-
-[[https://zuluedm.com/pricing-plans/?utm_source=Zulu%20eDM&utm_medium=Gitub%20Page&utm_campaign=SMTP-WP_plugin][https://zuluedm.com/trusted-sender/1.0/dist/img/ZulueDMLarge360.png]]
+This page has moved to here: [[https://support.zululabs.com/index.php?/Knowledgebase/Article/View/wordpress-plugin-zulu-edm-wp-smtp-email-plugin][WordPress Plugin Zulu eDM WP SMTP Email Plugin]]
